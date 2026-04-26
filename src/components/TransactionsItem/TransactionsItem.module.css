@@ -1,0 +1,103 @@
+.row {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+  transition: background 0.2s;
+}
+
+.row:hover {
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.td {
+  padding: 12px 16px;
+  font-size: 16px;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.right {
+  text-align: right;
+}
+
+.actions {
+  text-align: right;
+  white-space: nowrap;
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  justify-content: flex-end;
+}
+
+.income {
+  color: #24cca7;
+}
+
+.expense {
+  color: #ff6596;
+}
+
+.deleteBtn {
+  padding: 6px 16px;
+  border-radius: 20px;
+  background: #ff6596;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  border: none;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.deleteBtn:hover {
+  opacity: 0.8;
+}
+
+.editIconBtn {
+  padding: 6px;
+  color: rgba(255, 255, 255, 0.6);
+  cursor: pointer;
+  transition: color 0.2s;
+  display: flex;
+  align-items: center;
+}
+
+.editIconBtn:hover {
+  color: #c038e5;
+}
+
+/* Mobile card styles */
+.card {
+  background: rgba(255, 255, 255, 0.06);
+  border-radius: 16px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  border-left: 4px solid transparent;
+}
+
+.cardIncome {
+  border-left-color: #24cca7;
+}
+
+.cardExpense {
+  border-left-color: #ff6596;
+}
+
+.cardRow {
+  display: flex;
+  justify-content: space-between;
+  font-size: 16px;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.cardLabel {
+  font-weight: 700;
+  color: rgba(255, 255, 255, 0.5);
+}
+
+.cardActions {
+  display: flex;
+  gap: 12px;
+  margin-top: 8px;
+  align-items: center;
+}

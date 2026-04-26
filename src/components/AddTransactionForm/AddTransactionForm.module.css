@@ -1,0 +1,202 @@
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.toggle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+}
+
+.activeLabel {
+  font-size: 16px;
+  font-weight: 700;
+  color: #fff;
+}
+
+.inactiveLabel {
+  font-size: 16px;
+  color: rgba(255, 255, 255, 0.4);
+}
+
+.toggleBtn {
+  width: 44px;
+  height: 24px;
+  border-radius: 12px;
+  background: linear-gradient(97.69deg, #ffd8d0 2.03%, #ff6596 13.87%, #c038e5 52.73%, #8338ec 100%);
+  position: relative;
+  cursor: pointer;
+  border: none;
+  transition: background 0.3s;
+}
+
+.toggleExpense {
+  background: linear-gradient(97.69deg, #ff6596 0%, #c038e5 100%);
+}
+
+.toggleThumb {
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: #fff;
+  transition: left 0.3s;
+}
+
+.toggleExpense .toggleThumb {
+  left: 23px;
+}
+
+.row {
+  display: flex;
+  gap: 16px;
+}
+
+.row .field {
+  flex: 1;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.input {
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+  padding: 10px 0;
+  color: #fff;
+  font-size: 18px;
+  width: 100%;
+  outline: none;
+  transition: border-color 0.25s;
+  text-align: center;
+}
+
+.input::placeholder {
+  color: rgba(255, 255, 255, 0.4);
+}
+
+.input:focus {
+  border-bottom-color: #c038e5;
+}
+
+.fieldError {
+  border-bottom-color: #ff6596;
+}
+
+.select {
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+  padding: 10px 0;
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 16px;
+  width: 100%;
+  outline: none;
+  cursor: pointer;
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='white'%3E%3Cpath d='M7 10l5 5 5-5z'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 8px center;
+}
+
+.select option {
+  background: #2b2160;
+  color: #fff;
+}
+
+.datepicker {
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+  padding: 10px 0;
+  color: #fff;
+  font-size: 18px;
+  width: 100%;
+  outline: none;
+  text-align: center;
+  font-family: var(--font-family);
+  cursor: pointer;
+}
+
+.error {
+  font-size: 12px;
+  color: #ff6596;
+}
+
+.btnPrimary {
+  width: 100%;
+  padding: 16px;
+  border-radius: 20px;
+  background: linear-gradient(97.69deg, #ffd8d0 2.03%, #ff6596 13.87%, #c038e5 52.73%, #8338ec 100%);
+  color: #fff;
+  font-size: 18px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  border: none;
+  cursor: pointer;
+  transition: opacity 0.25s;
+}
+
+.btnPrimary:hover {
+  opacity: 0.9;
+}
+
+.btnSecondary {
+  width: 100%;
+  padding: 16px;
+  border-radius: 20px;
+  background: transparent;
+  color: #fff;
+  font-size: 18px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  cursor: pointer;
+  transition: background 0.25s;
+}
+
+.btnSecondary:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+/* Override react-datepicker styles */
+:global(.react-datepicker) {
+  background: #2b2160 !important;
+  border: 1px solid rgba(255, 255, 255, 0.1) !important;
+  border-radius: 12px !important;
+  font-family: var(--font-family) !important;
+}
+
+:global(.react-datepicker__header) {
+  background: rgba(255, 255, 255, 0.05) !important;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1) !important;
+}
+
+:global(.react-datepicker__current-month),
+:global(.react-datepicker__day-name) {
+  color: #fff !important;
+}
+
+:global(.react-datepicker__day) {
+  color: rgba(255, 255, 255, 0.8) !important;
+}
+
+:global(.react-datepicker__day:hover),
+:global(.react-datepicker__day--selected) {
+  background: #c038e5 !important;
+  border-radius: 50% !important;
+  color: #fff !important;
+}
+
+:global(.react-datepicker__navigation-icon::before) {
+  border-color: rgba(255, 255, 255, 0.6) !important;
+}

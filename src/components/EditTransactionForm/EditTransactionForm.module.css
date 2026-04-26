@@ -1,0 +1,126 @@
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.typeRow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  font-size: 16px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.incomeLabel {
+  color: #24cca7;
+}
+
+.expenseLabel {
+  color: #ff6596;
+}
+
+.typeInactive {
+  color: rgba(255, 255, 255, 0.3);
+}
+
+.divider {
+  color: rgba(255, 255, 255, 0.3);
+}
+
+.row {
+  display: flex;
+  gap: 16px;
+}
+
+.row .field {
+  flex: 1;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.input {
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+  padding: 10px 0;
+  color: #fff;
+  font-size: 18px;
+  width: 100%;
+  outline: none;
+  text-align: center;
+  transition: border-color 0.25s;
+}
+
+.input::placeholder {
+  color: rgba(255, 255, 255, 0.4);
+}
+
+.input:focus {
+  border-bottom-color: #c038e5;
+}
+
+.fieldError {
+  border-bottom-color: #ff6596;
+}
+
+.datepicker {
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+  padding: 10px 0;
+  color: #fff;
+  font-size: 18px;
+  width: 100%;
+  outline: none;
+  text-align: center;
+  font-family: var(--font-family);
+  cursor: pointer;
+}
+
+.error {
+  font-size: 12px;
+  color: #ff6596;
+}
+
+.btnPrimary {
+  width: 100%;
+  padding: 16px;
+  border-radius: 20px;
+  background: linear-gradient(97.69deg, #ffd8d0 2.03%, #ff6596 13.87%, #c038e5 52.73%, #8338ec 100%);
+  color: #fff;
+  font-size: 18px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  border: none;
+  cursor: pointer;
+  transition: opacity 0.25s;
+}
+
+.btnPrimary:hover {
+  opacity: 0.9;
+}
+
+.btnSecondary {
+  width: 100%;
+  padding: 16px;
+  border-radius: 20px;
+  background: transparent;
+  color: #fff;
+  font-size: 18px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  cursor: pointer;
+  transition: background 0.25s;
+}
+
+.btnSecondary:hover {
+  background: rgba(255, 255, 255, 0.1);
+}

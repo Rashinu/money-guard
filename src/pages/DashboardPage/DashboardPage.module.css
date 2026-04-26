@@ -1,0 +1,66 @@
+.page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: linear-gradient(180deg, #2b2160 0%, #1e1b3a 100%);
+}
+
+.container {
+  display: flex;
+  flex: 1;
+  gap: 0;
+}
+
+.sidebar {
+  width: 395px;
+  min-width: 395px;
+  padding: 32px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  border-right: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.currencyDesktop {
+  display: block;
+}
+
+.main {
+  flex: 1;
+  padding: 32px 40px;
+  overflow: auto;
+}
+
+@media (max-width: 767px) {
+  .container {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 100%;
+    min-width: unset;
+    padding: 16px;
+    border-right: none;
+    gap: 16px;
+  }
+
+  .currencyDesktop {
+    display: none;
+  }
+
+  .main {
+    padding: 16px;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 1279px) {
+  .sidebar {
+    width: 280px;
+    min-width: 280px;
+    padding: 24px 16px;
+  }
+
+  .main {
+    padding: 24px 20px;
+  }
+}

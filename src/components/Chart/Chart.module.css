@@ -1,0 +1,41 @@
+.wrapper {
+  display: flex;
+  justify-content: center;
+}
+
+.chartContainer {
+  position: relative;
+  width: 288px;
+  height: 288px;
+}
+
+.center {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  pointer-events: none;
+}
+
+.totalLabel {
+  font-size: 18px;
+  font-weight: 700;
+  color: #fff;
+}
+
+.empty {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 200px;
+  color: rgba(255, 255, 255, 0.4);
+  font-size: 16px;
+}
+
+@media (max-width: 767px) {
+  .chartContainer {
+    width: 240px;
+    height: 240px;
+  }
+}

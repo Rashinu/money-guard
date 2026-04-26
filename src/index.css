@@ -1,0 +1,93 @@
+:root {
+  --color-bg-dark: #1e1b3a;
+  --color-bg-medium: #2b2160;
+  --color-bg-card: rgba(255, 255, 255, 0.1);
+  --color-bg-sidebar: rgba(255, 255, 255, 0.06);
+  --color-accent-orange: #ff6501;
+  --color-accent-yellow: #f5a623;
+  --color-accent-pink: #c038e5;
+  --color-accent-coral: #ff868d;
+  --color-income: #24cca7;
+  --color-expense: #ff6596;
+  --color-white: #ffffff;
+  --color-white-70: rgba(255, 255, 255, 0.7);
+  --color-white-40: rgba(255, 255, 255, 0.4);
+  --color-white-10: rgba(255, 255, 255, 0.1);
+  --color-border: rgba(255, 255, 255, 0.2);
+  --color-input-bg: rgba(255, 255, 255, 0.06);
+  --gradient-btn: linear-gradient(97.69deg, #ffd8d0 2.03%, #ff6596 13.87%, #c038e5 52.73%, #8338ec 100%);
+  --gradient-bg: linear-gradient(180deg, #2b2160 0%, #1e1b3a 100%);
+  --shadow-modal: 0 40px 80px rgba(0, 0, 0, 0.4);
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-xl: 32px;
+  --font-family: 'Poppins', sans-serif;
+  --transition: 0.25s ease;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 16px;
+}
+
+body {
+  font-family: var(--font-family);
+  background: var(--gradient-bg);
+  min-height: 100vh;
+  color: var(--color-white);
+  -webkit-font-smoothing: antialiased;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  background: none;
+  font-family: var(--font-family);
+}
+
+input, select, textarea {
+  font-family: var(--font-family);
+}
+
+ul {
+  list-style: none;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+::-webkit-scrollbar {
+  width: 4px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-white-10);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-accent-pink);
+  border-radius: 4px;
+}
+
+.Toastify__toast {
+  font-family: var(--font-family) !important;
+  border-radius: var(--radius-sm) !important;
+}

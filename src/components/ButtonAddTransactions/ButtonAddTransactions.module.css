@@ -1,0 +1,31 @@
+.btn {
+  position: fixed;
+  bottom: 40px;
+  right: 40px;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: linear-gradient(97.69deg, #ffd8d0 2.03%, #ff6596 13.87%, #c038e5 52.73%, #8338ec 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 8px 24px rgba(192, 56, 229, 0.4);
+  transition: transform 0.25s, box-shadow 0.25s;
+  z-index: 50;
+  border: none;
+  cursor: pointer;
+}
+
+.btn:hover {
+  transform: scale(1.1);
+  box-shadow: 0 12px 32px rgba(192, 56, 229, 0.6);
+}
+
+@media (max-width: 767px) {
+  .btn {
+    bottom: 24px;
+    right: 24px;
+    width: 48px;
+    height: 48px;
+  }
+}
